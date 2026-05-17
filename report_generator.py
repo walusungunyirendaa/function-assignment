@@ -21,14 +21,13 @@ def create_student_report(name, backend, frontend, design):
         'grade': get_grade(avg)
     }
 
-def main():
-    name = input("Enter student name: ")
-    backend = int(input("Enter Backend marks: "))
-    frontend = int(input("Enter Frontend marks: "))
-    design = int(input("Enter Design marks: "))
+name = input("Enter student name: ")
+backend = int(input("Enter Backend marks: "))
+frontend = int(input("Enter Frontend marks: "))
+design = int(input("Enter Design marks: "))
     
-    report = create_student_report(name, backend, frontend, design)
-    print("\nOutput:")
-    print(report)
+report = create_student_report(name, backend, frontend, design)
+print("\nOutput:")
+print(report)
 
-main()
+
