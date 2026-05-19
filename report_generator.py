@@ -27,7 +27,7 @@ frontend = int(input("Enter Frontend marks: "))
 design = int(input("Enter Design marks: "))
     
 report = create_student_report(name, backend, frontend, design)
-print("\nOutput:")
+print("Output:")
 print(report)
 
 
